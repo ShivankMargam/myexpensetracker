@@ -44,3 +44,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # ensure the action has an explicit token and attempts enablement
+          token: ${{ secrets.GITHUB_TOKEN }}
+          enablement: true
