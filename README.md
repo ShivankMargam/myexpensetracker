@@ -1,7 +1,6 @@
 # Finance Tracker Web
 
-Radix-themed web app version of the Finance Tracker. No local desktop dependencies; runs in the browser.
-
+Finance Tracker: https://shivankmargam.github.io/myexpensetracker/
 Features:
 - Drag-and-drop .txt (JSON Lines or CSV) to load transactions
 - Input form with calendar date picker
@@ -10,6 +9,7 @@ Features:
 - Dark mode toggle and accent color select (Radix-like styling)
 - Export to CSV or TXT (JSONL)
 
+# Want to download? Follow the steps below on how to run it-**
 ## Run
 
 ```bash
@@ -26,21 +26,3 @@ Open the shown localhost URL.
 npm run build
 npm run preview
 ```
-
-## Data format
-
-JSON Lines (recommended):
-
-```json
-{"kind":"expense","amount":12.5,"category":"Groceries","date":"2025-10-01","note":"milk"}
-{"kind":"income","amount":3000,"category":"Job","date":"2025-10-01"}
-```
-
-or CSV per line:
-
-```
-expense,12.5,Groceries,2025-10-01,milk
-income,3000,Job,2025-10-01
-```
-
-Dates: yyyy-MM-dd.
